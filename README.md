@@ -5,7 +5,17 @@ Understand code. Generate knowledge.
 [**Baixar Windows e Linux**](https://github.com/viituux/octorgit/releases/latest) · [Testes automáticos](https://github.com/viituux/octorgit/actions/workflows/tests.yml)
 
 OctorGit lê projetos Python sem importar ou executar código, registra um snapshot de commit do GitHub e produz um inventário verificável. Versão **0.11.0**: mapas visuais, relatório com diagramas, trechos de código, histórico SQLite e comparação por snapshot. IA configurável continua opcional. IR **0.3.0**. A interface foi acrescentada por solicitação do usuário; o gate de qualidade do MVP continua pendente.
+## Em resumo
 
+| Item | O que o projeto faz |
+| --- | --- |
+| Análise | Lê código Python sem importar ou executar o projeto |
+| Rastreabilidade | Registra o commit SHA analisado e produz um inventário verificável |
+| Saída | Mapas visuais, relatórios HTML/SVG, trechos de código, histórico SQLite e comparação por snapshot |
+| IA | Opcional e configurável; quando usada, as afirmações são ligadas a evidências |
+| Interface | Aplicação local com busca global, painéis de evidências e exportação de relatório para PDF pelo navegador |
+
+> O gate de qualidade do MVP continua pendente, conforme registrado na documentação do projeto. Nenhum resultado de análise é inventado quando a evidência falta.
 ## Ícones das tecnologias — 0.11.0
 
 Cartões, canvas de arquitetura, resumo de tecnologias e painéis de evidências usam 47 marcas vetoriais empacotadas localmente, incluindo Python, JavaScript, TypeScript, Django, React, PostgreSQL, SQLite, Redis, Docker, Kubernetes, AWS e Azure. As cores dos ícones dão identificação visual sem alterar o restante do layout claro.
