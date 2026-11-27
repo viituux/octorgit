@@ -241,3 +241,11 @@ Verificações desta versão: **118 testes**, **20/20 pares método/rota em trê
 6. Após o gate de qualidade, evoluir da interface local para uma plataforma hospedada com Django/DRF + Celery/Redis + PostgreSQL e frontend React, se necessário.
 
 Segurança, limitações e arquitetura: `docs/SECURITY.md`, `docs/ARCHITECTURE.md` e `docs/IR_SPEC.md`.
+
+---
+
+## Autor
+
+**João Victor Marques de Lima da Luz** - Desenvolvedor de Software | Full Stack - Manaus, AM
+
+[Portfólio](https://joao-victor-marques-full-stack-developer-prv548ur7x.openbot.site) · [LinkedIn](https://linkedin.com/in/joao-victor-marques) · [GitHub](https://github.com/viituux) · joaomarques210103@gmail.com
